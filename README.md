@@ -9,7 +9,7 @@
 │ $ cat about.txt                                                      │
 │ > ece @ uoft                                                         │
 │ > i like to build, hoop, and work out                                │
-│ > seeking summer 2026 internships                                    │
+│ > ai engineer intern @ futurify                                      │
 │ > 2x hackathon winner                                                │
 │                                                                      │
 │ $ ls projects/                                                       │
