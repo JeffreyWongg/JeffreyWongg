@@ -10,7 +10,7 @@
 │ > ece @ uoft                                                         │
 │ > i like to build, hoop, and work out                                │
 │ > ai engineer intern @ futurify                                      │
-│ > 2x hackathon winner                                                │
+│ > 3x hackathon winner                                                │
 │                                                                      │
 │ $ ls projects/                                                       │
 │ > Polymolt  · AI Prediction Market                                   │
