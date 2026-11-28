@@ -14,14 +14,11 @@
 │ > ex web/tech exec @ jamhacks                                        │
 │ > 4x hackathon winner                                                │
 │                                                                      │
-│ $ cat publications.txt                                               │
-│ > <a href="https://drive.google.com/file/d/11leMKK58hA8AK9FxM0Ixf008mpOl9XPN/view?usp=sharing">Secure Drone Framework for Violent Crime Monitoring</a>                │
-│ > IEEE MobiWac 2026 · co-author                                      │
-│                                                                      │
 │ $ ls projects/                                                       │
-│ > <a href="https://github.com/JeffreyWongg/polymolt">Polymolt</a>      · AI Prediction Market                               │
-│ > <a href="https://github.com/jeffreywongg/sinatra">Sinatra</a>       · AI-Powered DAW                                     │
-│ > <a href="https://github.com/e-yang6/tung-tung-saharteries">Uncle</a> · Talk to yourself in VR                      │
+│ > IEEE MobiWac 2026 · co-author · <a href="https://drive.google.com/file/d/11leMKK58hA8AK9FxM0Ixf008mpOl9XPN/view?usp=sharing">paper</a>                              │
+│ > <a href="https://github.com/JeffreyWongg/polymolt">Polymolt</a>· AI Prediction Market                                     │
+│ > <a href="https://github.com/jeffreywongg/sinatra">Sinatra</a> · AI-Powered DAW                                           │
+│ > <a href="https://github.com/jeffreywongg/uncle">Uncle</a> · Talk to yourself in VR                                     │
 │                                                                      │
 │ $ cat skills.cfg                                                     │
 │ > [lang]  Python · C++ · C · JS · TS · C# · Ruby                     │
