@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=2000&color=00FF41&center=true&vCenter=true&width=700&lines=hi%2C+i'm+jeffrey+wong+%F0%9F%91%8B" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=2000&color=00FF41&center=true&vCenter=true&width=700&lines=hi%2C+i'm+jeffrey+wong+%F0%9F%91%8B" />
 </div>
 
 <table align="center" border="0" width="100%"><tr>
@@ -10,13 +10,18 @@
 │ > ece @ uoft                                                         │
 │ > i like to build, hoop, and work out                                │
 │ > ai engineer intern @ futurify                                      │
-│ > 3x hackathon winner                                                │
+│ > engineering @ hack the 6ix                                         │
+│ > ex web/tech exec @ jamhacks                                        │
+│ > 4x hackathon winner                                                │
+│                                                                      │
+│ $ cat publications.txt                                               │
+│ > <a href="https://drive.google.com/file/d/11leMKK58hA8AK9FxM0Ixf008mpOl9XPN/view?usp=sharing">Secure Drone Framework for Violent Crime Monitoring</a>                │
+│ > IEEE MobiWac 2026 · co-author                                      │
 │                                                                      │
 │ $ ls projects/                                                       │
-│ > Polymolt  · AI Prediction Market                                   │
-│ > Sinatra   · AI-Powered DAW                                         │
-│ > DroneAI   · ICUAS '26 (Review)                                     │
-│ > JAMHacks  · Canada's Largest High School Hackathon                 │
+│ > <a href="https://github.com/JeffreyWongg/polymolt">Polymolt</a>      · AI Prediction Market                               │
+│ > <a href="https://github.com/jeffreywongg/sinatra">Sinatra</a>       · AI-Powered DAW                                     │
+│ > <a href="https://github.com/e-yang6/tung-tung-saharteries">Uncle</a> · Talk to yourself in VR                      │
 │                                                                      │
 │ $ cat skills.cfg                                                     │
 │ > [lang]  Python · C++ · C · JS · TS · C# · Ruby                     │
