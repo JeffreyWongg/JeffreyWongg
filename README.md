@@ -16,9 +16,9 @@
 │                                                                      │
 │ $ ls projects/                                                       │
 │ > IEEE MobiWac 2026 · co-author · <a href="https://drive.google.com/file/d/11leMKK58hA8AK9FxM0Ixf008mpOl9XPN/view?usp=sharing">paper</a>                              │
-│ > <a href="https://github.com/JeffreyWongg/polymolt">Polymolt</a>· AI Prediction Market                                     │
-│ > <a href="https://github.com/jeffreywongg/sinatra">Sinatra</a> · AI-Powered DAW                                           │
-│ > <a href="https://github.com/jeffreywongg/uncle">Uncle</a> · Talk to yourself in VR                                     │
+│ > Polymolt · AI Prediction Market                                    │
+│ > Sinatra  · AI-Powered DAW                                          │
+│ > Uncle    · Talk to yourself in VR                                  │
 │                                                                      │
 │ $ cat skills.cfg                                                     │
 │ > [lang]  Python · C++ · C · JS · TS · C# · Ruby                     │
