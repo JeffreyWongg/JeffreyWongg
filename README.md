@@ -1,51 +1,8 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=2000&color=00FF41&center=true&vCenter=true&width=700&lines=hi%2C+i'm+jeffrey+wong+%F0%9F%91%8B" />
-</div>
+<a href="https://jeffreywong.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="art/banner-light.gif"><img src="art/banner-dark.gif" width="100%" alt="Jeffrey Wong. I like to build and hoop. AI Engineer Intern at Futurify, computer engineering at U of T, engineering at Hack the 6ix. A pixel basketball drops through a hoop."></picture></a>
 
-<table align="center" border="0" width="100%"><tr>
-<td width="68%" valign="top">
-<pre>
-┌──────────────────────────────────────────────────────────────────────┐
-│ $ cat about.txt                                                      │
-│ > ece @ uoft                                                         │
-│ > i like to build, hoop, and work out                                │
-│ > ai engineer intern @ futurify                                      │
-│ > engineering @ hack the 6ix                                         │
-│ > ex web/tech exec @ jamhacks                                        │
-│ > 4x hackathon winner                                                │
-│                                                                      │
-│ $ ls projects/                                                       │
-│ > IEEE MobiWac 2026 · co-author · <a href="https://drive.google.com/file/d/11leMKK58hA8AK9FxM0Ixf008mpOl9XPN/view?usp=sharing">paper</a>                              │
-│ > Polymolt · AI Prediction Market                                    │
-│ > Sinatra  · AI-Powered DAW                                          │
-│ > Uncle    · Talk to yourself in VR                                  │
-│                                                                      │
-│ $ cat skills.cfg                                                     │
-│ > [lang]  Python · C++ · C · JS · TS · C# · Ruby                     │
-│ > [web]   React · Next.js · Tailwind · Three.js · FastAPI · Node.js  │
-│ > [tools] Git · Supabase · MongoDB · OpenCV · ArcGIS · Arduino       │
-└──────────────────────────────────────────────────────────────────────┘
-</pre>
-</td>
-<td width="32%" align="center" valign="middle">
-<pre>
-     ██╗ ██╗    ██╗
-     ██║ ██║    ██║
-     ██║ ██║ █╗ ██║
-██   ██║ ██║███╗██║
-╚█████╔╝ ╚███╔███╔╝
- ╚════╝   ╚══╝╚══╝
-</pre>
+**projects**
 
-![coleman ronnie GIF](https://github.com/user-attachments/assets/548a9c6b-c2de-4c99-b757-a6ddab5e4a4c)
-</td>
-</tr></table>
+<a href="https://jeffreywong.vercel.app/work/uncle"><picture><source media="(prefers-color-scheme: light)" srcset="art/card-uncle-light.png"><img src="art/card-uncle-dark.png" width="50%" alt="Uncle: talk to yourself at 70, in VR. Won 2 prizes at Hack Western 13"></picture></a><a href="https://jeffreywong.vercel.app/work/aortic-branch-detection"><picture><source media="(prefers-color-scheme: light)" srcset="art/card-aortic-light.png"><img src="art/card-aortic-dark.png" width="50%" alt="Aortic: finds arteries in CT scans. Won Community Choice at Battle of the Schools"></picture></a>
+<a href="https://jeffreywong.vercel.app/work/polymolt"><picture><source media="(prefers-color-scheme: light)" srcset="art/card-polymolt-light.png"><img src="art/card-polymolt-dark.png" width="50%" alt="Polymolt: AI agents placing simulated bets"></picture></a><a href="https://jeffreywong.vercel.app/work/sinatra"><picture><source media="(prefers-color-scheme: light)" srcset="art/card-sinatra-light.png"><img src="art/card-sinatra-dark.png" width="50%" alt="Sinatra: turns humming into real instruments"></picture></a>
 
-<div align="center">
-
-[⟶ linkedin](https://www.linkedin.com/in/jeffrey-wong-bb1173261/) &nbsp;·&nbsp;
-[⟶ portfolio](https://jeffreywong.vercel.app/) &nbsp;·&nbsp;
-[⟶ resume](https://drive.google.com/file/d/1sHMqvEoouOLM8mQ4D6uzzcHbe494eq8T/view?usp=sharing) &nbsp;·&nbsp;
-[⟶ email](mailto:jeffreyy.wong@mail.utoronto.ca)
-
-</div>
+<a href="https://jeffreywong.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="art/link-portfolio-light.png"><img src="art/link-portfolio-dark.png" height="44" alt="Portfolio"></picture></a><a href="https://jeffreywong.vercel.app/resume.pdf"><picture><source media="(prefers-color-scheme: light)" srcset="art/link-resume-light.png"><img src="art/link-resume-dark.png" height="44" alt="Resume"></picture></a><a href="https://jeffreywong.vercel.app/work/paper"><picture><source media="(prefers-color-scheme: light)" srcset="art/link-paper-light.png"><img src="art/link-paper-dark.png" height="44" alt="IEEE paper: a secure drone framework"></picture></a><a href="https://www.linkedin.com/in/jeffrey-wongg"><picture><source media="(prefers-color-scheme: light)" srcset="art/link-linkedin-light.png"><img src="art/link-linkedin-dark.png" height="44" alt="LinkedIn"></picture></a><a href="mailto:jeffrey.wong.businessmail@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="art/link-email-light.png"><img src="art/link-email-dark.png" height="44" alt="Email"></picture></a>
